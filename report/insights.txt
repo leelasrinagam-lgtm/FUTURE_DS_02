@@ -1,0 +1,19 @@
+Customer Churn Analysis - Key Insights
+
+1. Approximately 26.54% of customers have churned.
+2. Customers with month-to-month contracts have the highest churn rate.
+3. Customers with shorter tenure are more likely to leave.
+4. Customers paying higher monthly charges tend to churn more.
+5. Customers using Electronic Check as the payment method show higher churn.
+6. Long-term contract customers are more likely to stay.
+7. Customers with higher Customer Lifetime Value (CLV) are generally retained for longer.
+
+Business Recommendations
+
+- Offer discounts for customers choosing yearly or two-year contracts.
+- Improve onboarding and engagement during the first few months of subscription.
+- Provide loyalty rewards for long-term customers.
+- Identify high-risk customers early and offer personalized retention plans.
+- Improve customer support for customers with high monthly charges.
+- Encourage customers to switch to more stable payment methods if appropriate.
+- Regularly monitor churn trends using a dashboard.
